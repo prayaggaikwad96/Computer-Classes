@@ -1,6 +1,6 @@
 # Branch Protection Policy
 
-**Live status checked: 26 November 2026**
+**Live status checked: 30 November 2026**
 
 GitHub's branch listing currently reports:
 
@@ -9,18 +9,18 @@ GitHub's branch listing currently reports:
 | `main` | Default branch | `true` |
 | `Developer` | Development branch | `false` |
 
-The `main` branch is protected at the branch level. This does **not** prove that every recommended setting is enabled: the connected GitHub integration cannot read the detailed classic branch-protection rules (the endpoint returned 403). The repository-level rulesets endpoint returned an empty list.
+The `main` branch is protected at the branch level. This does **not** prove that every recommended setting is enabled. The connected GitHub integration cannot read detailed classic branch-protection rules (403: Resource not accessible by integration). The repository-level rulesets endpoint returned an empty list.
 
 ## Recommended policy
 
-Keep `main` protected. If `Developer` remains an active integration branch, protect it as well.
+Keep `main` protected. If `Developer` remains an active integration branch, protect it as well. Do not claim `Developer` is protected until its branch API flag and effective settings confirm it.
 
 For each active protected branch:
 
 - Require pull requests before merging.
 - Require independent approval when another qualified reviewer is available; never treat the PR author's own review as approval.
 - Dismiss stale approvals after new commits and require review conversations to be resolved.
-- Require only status checks that actually run reliably for the branch and its pull requests. This repository currently has a CodeQL workflow; verify its exact check context before making it mandatory.
+- Require only status checks that actually run reliably for the branch and its pull requests. Verify the exact CodeQL check context on a pull request before making it mandatory.
 - Block force pushes and branch deletion.
 - Include administrators in protection and restrict bypass to documented emergencies.
 
