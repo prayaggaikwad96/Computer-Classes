@@ -8,9 +8,10 @@ updates:
       time: "04:00"
       timezone: "Asia/Kolkata"
     open-pull-requests-limit: 5
-    labels:
-      - "dependencies"
-      - "github-actions"
+    groups:
+      codeql-actions:
+        patterns:
+          - "github/codeql-action/*"
     commit-message:
       prefix: "ci(deps)"
       include: "scope"
