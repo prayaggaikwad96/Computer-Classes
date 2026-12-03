@@ -4,6 +4,19 @@ A structured learning archive for computer-science and IT class notes, practical
 
 This repository is a study archive, not a single runnable application. Course materials are added as they are prepared; the subject folders described below are an organizational plan, not a claim that every folder already exists.
 
+## Verified repository state — 3 December 2026
+
+- **Default branch:** `main`
+- **Current `main`:** `9ebd3784869ce549403cdf03c8603eb59ca94785`
+- **Current `Developer`:** `5ca4473e12569f31041581170ae4e9f3d9ddd7d0`
+- **Remote comparison:** `main` is 2 commits ahead; `Developer` is 0 commits ahead.
+- **Branch protection flags:** `main=true`; `Developer=false`. The detailed classic protection settings could not be read through the connected GitHub integration.
+- **Repository rulesets:** none returned.
+- **Main check runs:** 2/2 records named `CodeQL analysis` completed successfully on the current main SHA. This is not a comprehensive application test suite.
+- **Synchronization:** [PR #26](https://github.com/prayaggaikwad96/Computer-Classes/pull/26) is a draft proposal to fast-forward `Developer` to `main`. Do not merge until the changed files and local worktree recovery are reviewed.
+
+See the [live repository audit](docs/live-repository-audit-2026-12-03.md) for the branch inventory, governance limitations, and remaining recovery steps. The [21 November account audit](docs/github-account-remediation-audit-2026-11-21.md) is historical.
+
 ## How to use this repository
 
 1. Open the subject and topic folder relevant to the material you are studying.
@@ -19,6 +32,7 @@ The root currently contains the repository guidance and project-maintenance file
 ```text
 .
 ├── .github/
+│   ├── BRANCH_PROTECTION.md
 │   ├── CODEOWNERS
 │   ├── ISSUE_TEMPLATE/
 │   ├── ISSUE_TEMPLATE.md
@@ -28,6 +42,9 @@ The root currently contains the repository guidance and project-maintenance file
 ├── CODE_OF_CONDUCT.md
 ├── CONTRIBUTING.md
 ├── README.md
+├── docs/
+│   ├── github-account-remediation-audit-2026-11-21.md
+│   └── live-repository-audit-2026-12-03.md
 ├── SECURITY.md
 └── profile-readme-template.md
 ```
