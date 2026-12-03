@@ -12,7 +12,7 @@ This repository is a study archive, not a single runnable application. Course ma
 - **Remote comparison:** `main` is 2 commits ahead; `Developer` is 0 commits ahead.
 - **Branch protection flags:** `main=true`; `Developer=false`. The detailed classic protection settings could not be read through the connected GitHub integration.
 - **Repository rulesets:** none returned.
-- **Main check runs:** 2/2 records named `CodeQL analysis` completed successfully on the current main SHA. This is not a comprehensive application test suite.
+- **Main check runs:** 4/4 returned check-run records completed successfully on the captured `main` SHA. These include CodeQL results; this is not a comprehensive application test suite.
 - **Synchronization:** [PR #26](https://github.com/prayaggaikwad96/Computer-Classes/pull/26) is a draft proposal to fast-forward `Developer` to `main`. Do not merge until the changed files and local worktree recovery are reviewed.
 - **Documentation:** [PR #27](https://github.com/prayaggaikwad96/Computer-Classes/pull/27) proposes the current audit and governance documentation refresh.
 
