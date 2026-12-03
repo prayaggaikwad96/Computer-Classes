@@ -13,7 +13,7 @@ This is a remote-only snapshot. It does not verify local worktree state, ignored
 - Branch listing: **22 refs** at this snapshot — 2 primary refs and 20 other refs, including 1 safety backup reference. Preserve all non-primary refs until their purpose and unique history have been checked.
 - Branch API reports `main protected=true` and `Developer protected=false`.
 - The repository rulesets endpoint returned no rulesets. Detailed classic branch-protection settings could not be read through the connected integration (403).
-- The current `main` head has 2 check-run records, both named `CodeQL analysis`, and both completed successfully. CodeQL is configured for GitHub Actions workflows only; this is not a general test suite for course materials.
+- The current `main` head has 4 returned check-run records, all completed successfully at the captured snapshot. CodeQL is configured for GitHub Actions workflows only; this is not a general test suite for course materials.
 - Dependabot is configured for weekly GitHub Actions dependency updates only.
 
 ## Pull requests
@@ -47,7 +47,7 @@ PR #26 is a draft proposal with `main` as the head and `Developer` as the base. 
 - Main 2 commits ahead, Developer 0 commits ahead.
 - Three changed paths: `.github/BRANCH_PROTECTION.md`, `.github/dependabot.yml`, and `.github/workflows/codeql.yml`.
 
-The current `main` head has two successful CodeQL check-run records. PR checks must still be verified on the exact PR head after any changes.
+The current `main` head had 4/4 returned check-run records completed successfully at this audit snapshot. PR checks must still be verified on the exact PR head after any changes.
 
 Do not merge until:
 1. The complete three-file patch and the two commits are reviewed.
