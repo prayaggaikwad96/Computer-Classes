@@ -14,6 +14,7 @@ This repository is a study archive, not a single runnable application. Course ma
 - **Repository rulesets:** none returned.
 - **Main check runs:** 2/2 records named `CodeQL analysis` completed successfully on the current main SHA. This is not a comprehensive application test suite.
 - **Synchronization:** [PR #26](https://github.com/prayaggaikwad96/Computer-Classes/pull/26) is a draft proposal to fast-forward `Developer` to `main`. Do not merge until the changed files and local worktree recovery are reviewed.
+- **Documentation:** [PR #27](https://github.com/prayaggaikwad96/Computer-Classes/pull/27) proposes the current audit and governance documentation refresh.
 
 See the [live repository audit](docs/live-repository-audit-2026-12-03.md) for the branch inventory, governance limitations, and remaining recovery steps. The [21 November account audit](docs/github-account-remediation-audit-2026-11-21.md) is historical.
 
