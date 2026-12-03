@@ -23,7 +23,7 @@ This is a remote-only snapshot. It does not verify local worktree state, ignored
 | [#26](https://github.com/prayaggaikwad96/Computer-Classes/pull/26) | Open, draft | `Developer` ← `main` | 2 commits; 3 files; 34 additions and 18 deletions. Draft sync proposal; do not merge until local recovery and final diff review pass. |
 | [#25](https://github.com/prayaggaikwad96/Computer-Classes/pull/25) | Merged 30 November 2026 | `main` ← branch protection review | Updated branch protection guidance. Its documentation is refreshed by this audit branch. |
 
-There are no other open pull requests at this snapshot.
+[PR #27](https://github.com/prayaggaikwad96/Computer-Classes/pull/27) is the current documentation refresh. Both #26 and #27 are open; #26 remains a draft sync proposal and #27 is ready for review.
 
 ## Branch inventory and retention
 
