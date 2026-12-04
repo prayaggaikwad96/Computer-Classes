@@ -1,4 +1,4 @@
-# Branch Protection Policy — 3 December 2026
+# Branch Protection Policy — 4 December 2026
 
 Repository: [prayaggaikwad96/Computer-Classes](https://github.com/prayaggaikwad96/Computer-Classes)
 
@@ -7,13 +7,13 @@ Repository: [prayaggaikwad96/Computer-Classes](https://github.com/prayaggaikwad9
 | Item | Observed value |
 | --- | --- |
 | Default branch | `main` |
-| Current `main` SHA | `9ebd3784869ce549403cdf03c8603eb59ca94785` |
+| Current `main` SHA | `fc9bb23ba8f7bdf52a828afdae02e4dd0b3e14ec` |
 | Current `Developer` SHA | `5ca4473e12569f31041581170ae4e9f3d9ddd7d0` |
-| `main` ahead / `Developer` behind | 2 / 0 commits |
+| `main` ahead / `Developer` behind | 3 / 0 commits |
 | `main` branch protected flag | `true` |
 | `Developer` branch protected flag | `false` |
 | Repository rulesets | None returned |
-| Open synchronization PR | [#26 — draft](https://github.com/prayaggaikwad96/Computer-Classes/pull/26) |
+| Open synchronization PR | [#26 — draft](https://github.com/prayaggaikwad96/Computer-Classes/pull/26); 3 commits, 5 changed files |
 
 The flags are GitHub's branch-listing observations. The detailed classic branch-protection endpoint returned an access error through the connected integration, so the exact review count, required contexts, bypass rules, administrator enforcement, force-push and deletion restrictions could not be independently verified. An empty rulesets response does not negate classic branch protection.
 
@@ -32,15 +32,17 @@ The flags are GitHub's branch-listing observations. The detailed classic branch-
 
 GitHub compares `Developer` as the base and `main` as the head:
 
-- `main` is 2 commits ahead.
+- `main` is 3 commits ahead.
 - `Developer` is 0 commits ahead.
 - The remote graph is fast-forward-compatible.
-- The difference spans three paths: `.github/BRANCH_PROTECTION.md`, `.github/dependabot.yml`, and `.github/workflows/codeql.yml`.
+- The difference spans five paths: `.github/BRANCH_PROTECTION.md`, `.github/dependabot.yml`, `.github/workflows/codeql.yml`, `README.md`, and `docs/live-repository-audit-2026-12-03.md`.
 
-[PR #26](https://github.com/prayaggaikwad96/Computer-Classes/pull/26) proposes that update as a draft PR. Do not merge it until the exact patch is reviewed, the local working copy is inspected, and an independent backup is verified and restorable. The remote ancestry does not prove local files are clean or backed up.
+[PR #26](https://github.com/prayaggaikwad96/Computer-Classes/pull/26) proposes that update as a draft PR. Live metadata reports 3 commits, 5 changed files, 142 additions and 19 deletions. Keep it draft until the exact patch is reviewed, the local working copy is inspected, an independent backup is verified and restorable, and `Developer` protection is configured if the branch remains active. The remote ancestry does not prove local files are clean or backed up.
 
 ## Apply and verify
 
 Use **Repository Settings → Rules → Rulesets** or **Settings → Branches** to configure protection. This file documents the observed state and recommended policy; it does not change GitHub settings.
 
 After making a settings change, verify the live branch flags, effective protection summary, exact required check contexts, bypass actors, and a harmless test pull request. Re-fetch the settings before describing a policy as active.
+
+PR #27 merged on 4 December 2026 as `fc9bb23ba8f7bdf52a828afdae02e4dd0b3e14ec`; it published the audit and governance documentation refresh. The current `main` head had 3/3 check-run records complete successfully at the captured snapshot. PR #26 remains draft and is not approved for synchronization.
