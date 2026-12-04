@@ -7,16 +7,18 @@ This repository is a study archive, not a single runnable application. Course ma
 ## Verified repository state — 4 December 2026
 
 - **Default branch:** `main`
-- **Current `main`:** `fc9bb23ba8f7bdf52a828afdae02e4dd0b3e14ec`
+- **Current `main`:** `c638578012fd66fdab0e24fecc4451c2cbe2b33f`
 - **Current `Developer`:** `5ca4473e12569f31041581170ae4e9f3d9ddd7d0`
-- **Remote comparison:** `main` is 3 commits ahead; `Developer` is 0 commits ahead.
-- **Branch protection flags:** `main=true`; `Developer=false`. The detailed classic protection settings could not be read through the connected GitHub integration.
+- **Remote comparison:** `main` is 4 commits ahead; `Developer` is 0 commits ahead. This proves remote ancestry only, not local worktree synchronization.
+- **Branch protection flags:** `main=true`; `Developer=false`. The connected integration cannot read the complete classic protection configuration, so effective review, bypass, force-push, deletion and required-check settings remain unverified.
+- **Required checks:** the branch API returned no required-check contexts for `main`; do not assume its successful CodeQL records are enforced as merge requirements.
 - **Repository rulesets:** none returned.
-- **Main check runs:** 3/3 returned check-run records completed successfully on the captured `main` SHA. These include CodeQL results; this is not a comprehensive application test suite.
-- **Synchronization:** [PR #26](https://github.com/prayaggaikwad96/Computer-Classes/pull/26) is a draft proposal to fast-forward `Developer` to `main`. Do not merge until the changed files and local worktree recovery are reviewed.
-- **Documentation:** PR #27 merged on 4 December 2026, publishing the audit and governance documentation refresh. PR #26 remains the only open pull request and is a draft synchronization proposal.
+- **Main check runs:** 3/3 check-run records completed successfully on `c638578012fd66fdab0e24fecc4451c2cbe2b33f`. They are CodeQL-related records, not a comprehensive application or course-material test suite.
+- **Branch inventory:** 23 refs were returned (2 primary refs and 21 other refs, including 1 safety backup). Preserve non-primary refs pending unique-history and independent recovery review.
+- **Synchronization:** [PR #26](https://github.com/prayaggaikwad96/Computer-Classes/pull/26) is a draft proposal to fast-forward `Developer` to `main`. It changes 5 files (145 additions, 19 deletions) across 4 commits. Do not merge until its full patch, local worktree, independent backup and Developer governance are reviewed.
+- **Documentation:** PRs #27 and #28 are merged. PR #26 remains the only open pull request and is a draft synchronization proposal.
 
-See the [4 December live repository audit](docs/live-repository-audit-2026-12-03.md) for the branch inventory, governance limitations, and remaining recovery steps. The [21 November account audit](docs/github-account-remediation-audit-2026-11-21.md) is historical.
+See the [4 December live repository audit](docs/live-repository-audit-2026-12-03.md) for branch inventory, governance limitations and recovery requirements. The [21 November account audit](docs/github-account-remediation-audit-2026-11-21.md) is historical.
 
 ## How to use this repository
 
