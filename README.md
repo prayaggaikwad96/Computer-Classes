@@ -4,19 +4,19 @@ A structured learning archive for computer-science and IT class notes, practical
 
 This repository is a study archive, not a single runnable application. Course materials are added as they are prepared; the subject folders described below are an organizational plan, not a claim that every folder already exists.
 
-## Verified repository state — 3 December 2026
+## Verified repository state — 4 December 2026
 
 - **Default branch:** `main`
-- **Current `main`:** `9ebd3784869ce549403cdf03c8603eb59ca94785`
+- **Current `main`:** `fc9bb23ba8f7bdf52a828afdae02e4dd0b3e14ec`
 - **Current `Developer`:** `5ca4473e12569f31041581170ae4e9f3d9ddd7d0`
-- **Remote comparison:** `main` is 2 commits ahead; `Developer` is 0 commits ahead.
+- **Remote comparison:** `main` is 3 commits ahead; `Developer` is 0 commits ahead.
 - **Branch protection flags:** `main=true`; `Developer=false`. The detailed classic protection settings could not be read through the connected GitHub integration.
 - **Repository rulesets:** none returned.
-- **Main check runs:** 4/4 returned check-run records completed successfully on the captured `main` SHA. These include CodeQL results; this is not a comprehensive application test suite.
+- **Main check runs:** 3/3 returned check-run records completed successfully on the captured `main` SHA. These include CodeQL results; this is not a comprehensive application test suite.
 - **Synchronization:** [PR #26](https://github.com/prayaggaikwad96/Computer-Classes/pull/26) is a draft proposal to fast-forward `Developer` to `main`. Do not merge until the changed files and local worktree recovery are reviewed.
-- **Documentation:** [PR #27](https://github.com/prayaggaikwad96/Computer-Classes/pull/27) proposes the current audit and governance documentation refresh.
+- **Documentation:** PR #27 merged on 4 December 2026, publishing the audit and governance documentation refresh. PR #26 remains the only open pull request and is a draft synchronization proposal.
 
-See the [live repository audit](docs/live-repository-audit-2026-12-03.md) for the branch inventory, governance limitations, and remaining recovery steps. The [21 November account audit](docs/github-account-remediation-audit-2026-11-21.md) is historical.
+See the [4 December live repository audit](docs/live-repository-audit-2026-12-03.md) for the branch inventory, governance limitations, and remaining recovery steps. The [21 November account audit](docs/github-account-remediation-audit-2026-11-21.md) is historical.
 
 ## How to use this repository
 

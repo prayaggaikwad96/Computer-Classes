@@ -1,4 +1,4 @@
-# Live Repository Audit — 3 December 2026
+# Live Repository Audit — 4 December 2026
 
 Repository: [prayaggaikwad96/Computer-Classes](https://github.com/prayaggaikwad96/Computer-Classes)
 
@@ -7,27 +7,27 @@ This is a remote-only snapshot. It does not verify local worktree state, ignored
 ## Executive status
 
 - Repository is public, unarchived, and uses `main` as its default branch.
-- Current `main`: `9ebd3784869ce549403cdf03c8603eb59ca94785`.
+- Current `main`: `fc9bb23ba8f7bdf52a828afdae02e4dd0b3e14ec`.
 - Current `Developer`: `5ca4473e12569f31041581170ae4e9f3d9ddd7d0`.
-- Compare (`Developer` base, `main` head): `main` is **2 commits ahead and 0 behind**. The remote graph is fast-forward-compatible.
+- Compare (`Developer` base, `main` head): `main` is **3 commits ahead and 0 behind**. The remote graph is fast-forward-compatible.
 - Branch listing: **22 refs** at this snapshot — 2 primary refs and 20 other refs, including 1 safety backup reference. Preserve all non-primary refs until their purpose and unique history have been checked.
 - Branch API reports `main protected=true` and `Developer protected=false`.
 - The repository rulesets endpoint returned no rulesets. Detailed classic branch-protection settings could not be read through the connected integration (403).
-- The current `main` head has 4 returned check-run records, all completed successfully at the captured snapshot. CodeQL is configured for GitHub Actions workflows only; this is not a general test suite for course materials.
+- Current `main` head `fc9bb23ba8f7bdf52a828afdae02e4dd0b3e14ec` has **3/3 check-run records completed successfully** at capture. CodeQL is configured for GitHub Actions workflows only; this is not a general test suite for course materials.
 - Dependabot is configured for weekly GitHub Actions dependency updates only.
 
 ## Pull requests
 
 | PR | State | Base ← head | Scope / disposition |
 | --- | --- | --- | --- |
-| [#26](https://github.com/prayaggaikwad96/Computer-Classes/pull/26) | Open, draft | `Developer` ← `main` | 2 commits; 3 files; 34 additions and 18 deletions. Draft sync proposal; do not merge until local recovery and final diff review pass. |
-| [#25](https://github.com/prayaggaikwad96/Computer-Classes/pull/25) | Merged 30 November 2026 | `main` ← branch protection review | Updated branch protection guidance. Its documentation is refreshed by this audit branch. |
+| [#26](https://github.com/prayaggaikwad96/Computer-Classes/pull/26) | Open, draft | `Developer` ← `main` | 3 commits; 5 files; 142 additions and 19 deletions. Draft sync proposal; do not merge until local recovery, branch protection and final diff review pass. |
+| [#27](https://github.com/prayaggaikwad96/Computer-Classes/pull/27) | Merged 4 December 2026 | `main` ← documentation branch | Three documentation/governance files; merged as `fc9bb23ba8f7bdf52a828afdae02e4dd0b3e14ec`. |
 
-[PR #27](https://github.com/prayaggaikwad96/Computer-Classes/pull/27) is the current documentation refresh. Both #26 and #27 are open; #26 remains a draft sync proposal and #27 is ready for review.
+PR #27 published the refreshed README, branch protection policy, and live audit. PR #26 remains the only open pull request.
 
 ## Branch inventory and retention
 
-The remote branch list contained 22 refs: `main`, `Developer`, 19 non-primary work/review/maintenance branches, and one `safety/backup-developer-2026-10-30` ref. Do not delete these branches just to reduce the branch count. Review each branch's unique commits, PR references, and purpose first; retain the safety reference until an independent external recovery copy has been verified.
+The remote branch list contains 22 refs: `main`, `Developer`, 19 non-primary work/review/maintenance branches, and one `safety/backup-developer-2026-10-30` ref. Do not delete these branches just to reduce the branch count. Review each branch's unique commits, PR references, and purpose first; retain the safety reference until an independent external recovery copy has been verified.
 
 ## Branch protection and governance
 
@@ -42,15 +42,16 @@ Keep `main` protected. Protect `Developer` before using it as a routine integrat
 
 PR #26 is a draft proposal with `main` as the head and `Developer` as the base. GitHub reports:
 
-- Main: `9ebd3784869ce549403cdf03c8603eb59ca94785`.
+- Main: `fc9bb23ba8f7bdf52a828afdae02e4dd0b3e14ec`.
 - Developer: `5ca4473e12569f31041581170ae4e9f3d9ddd7d0`.
-- Main 2 commits ahead, Developer 0 commits ahead.
-- Three changed paths: `.github/BRANCH_PROTECTION.md`, `.github/dependabot.yml`, and `.github/workflows/codeql.yml`.
+- Main 3 commits ahead, Developer 0 commits ahead.
+- Five changed paths: `.github/BRANCH_PROTECTION.md`, `.github/dependabot.yml`, `.github/workflows/codeql.yml`, `README.md`, and `docs/live-repository-audit-2026-12-03.md`.
+- PR metadata: 142 additions and 19 deletions.
 
-The current `main` head had 4/4 returned check-run records completed successfully at this audit snapshot. PR checks must still be verified on the exact PR head after any changes.
+The current `main` head had 3/3 returned check-run records completed successfully at this audit snapshot. PR checks must still be verified on the exact PR head after any changes.
 
 Do not merge until:
-1. The complete three-file patch and the two commits are reviewed.
+1. The complete five-file patch and all three commits are reviewed.
 2. The local Computer-Classes worktree is checked for uncommitted, untracked, ignored, and local-only changes.
 3. A private backup is created and restore-tested.
 4. Exact-head checks pass.
@@ -67,7 +68,7 @@ No primary ref has been moved, no force push has been used, and no recovery bran
 
 ## Local recovery — outstanding
 
-Remote GitHub access cannot verify the local Computer-Classes working copy, local-only commits, untracked or ignored files, external backup copies, or restore tests. Before synchronizing, inspect the local worktree, create a private backup, copy it to independent storage, verify hashes, and test restoration from that copy. Do not upload backups containing credentials or personal data to GitHub.
+Remote GitHub access cannot verify the local Computer-Classes working copy, local-only commits, untracked or ignored files, external backup copies, or restore tests. Before synchronizing, inspect the local worktree, create a private backup, copy it to independent storage, verify hashes, and test restoration from that copy. Do not upload backups containing credentials or personal data.
 
 ## Historical audit
 
