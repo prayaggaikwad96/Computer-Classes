@@ -4,6 +4,22 @@ A structured learning archive for computer-science and IT class notes, practical
 
 This repository is a study archive, not a single runnable application. Course materials are added as they are prepared; the subject folders described below are an organizational plan, not a claim that every folder already exists.
 
+## Verified repository state — 4 December 2026
+
+- **Default branch:** `main`
+- **Current `main`:** `c638578012fd66fdab0e24fecc4451c2cbe2b33f`
+- **Current `Developer`:** `5ca4473e12569f31041581170ae4e9f3d9ddd7d0`
+- **Remote comparison:** `main` is 4 commits ahead; `Developer` is 0 commits ahead. This proves remote ancestry only, not local worktree synchronization.
+- **Branch protection flags:** `main=true`; `Developer=false`. The connected integration cannot read the complete classic protection configuration, so effective review, bypass, force-push, deletion and required-check settings remain unverified.
+- **Required checks:** the branch API returned no required-check contexts for `main`; do not assume its successful CodeQL records are enforced as merge requirements.
+- **Repository rulesets:** none returned.
+- **Main check runs:** 3/3 check-run records completed successfully on `c638578012fd66fdab0e24fecc4451c2cbe2b33f`. They are CodeQL-related records, not a comprehensive application or course-material test suite.
+- **Branch inventory:** 23 refs were returned (2 primary refs and 21 other refs, including 1 safety backup). Preserve non-primary refs pending unique-history and independent recovery review.
+- **Synchronization:** [PR #26](https://github.com/prayaggaikwad96/Computer-Classes/pull/26) is a draft proposal to fast-forward `Developer` to `main`. It changes 5 files (145 additions, 19 deletions) across 4 commits. Do not merge until its full patch, local worktree, independent backup and Developer governance are reviewed.
+- **Documentation:** PRs #27 and #28 are merged. PR #26 remains the only open pull request and is a draft synchronization proposal.
+
+See the [4 December live repository audit](docs/live-repository-audit-2026-12-03.md) for branch inventory, governance limitations and recovery requirements. The [21 November account audit](docs/github-account-remediation-audit-2026-11-21.md) is historical.
+
 ## How to use this repository
 
 1. Open the subject and topic folder relevant to the material you are studying.
@@ -19,6 +35,7 @@ The root currently contains the repository guidance and project-maintenance file
 ```text
 .
 ├── .github/
+│   ├── BRANCH_PROTECTION.md
 │   ├── CODEOWNERS
 │   ├── ISSUE_TEMPLATE/
 │   ├── ISSUE_TEMPLATE.md
@@ -28,6 +45,9 @@ The root currently contains the repository guidance and project-maintenance file
 ├── CODE_OF_CONDUCT.md
 ├── CONTRIBUTING.md
 ├── README.md
+├── docs/
+│   ├── github-account-remediation-audit-2026-11-21.md
+│   └── live-repository-audit-2026-12-03.md
 ├── SECURITY.md
 └── profile-readme-template.md
 ```
